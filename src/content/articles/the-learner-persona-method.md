@@ -110,6 +110,12 @@ In my experience teaching at UNC's School of Education and NC State's College of
 
 If you haven't done research calls yet, start with 5 conversations. Ask open-ended questions: "Tell me about your experience with [topic]." "What have you tried so far?" "What's been the hardest part?" "If this course could solve one thing for you, what would it be?" These conversations are more valuable than any avatar worksheet.
 
+<p>You can start with people you already know. This Ruzuku video turns ten conversations into a first class.</p>
+
+<div style="max-width:720px;margin:0 auto 24px;"><iframe width="720" height="405" src="https://www.youtube-nocookie.com/embed/7ATDndjfsvk" title="How to Sell an Online Course With No Audience" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;"></iframe></div>
+
+<p>There’s a longer piece on <a href="https://www.ruzuku.com/learn/articles/launch-with-no-audience">starting without an audience</a>. Both are from Ruzuku, where I’m co-founder and CEO.</p>
+
 ## How the Persona Drives Design
 
 Once you have a learner persona, every course design decision has a reference point:

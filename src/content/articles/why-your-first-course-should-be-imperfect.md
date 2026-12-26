@@ -78,6 +78,12 @@ The most valuable pilots are live — real students, real-time pacing, real inte
 
 You don't need perfect slides or professional video. You need a clear structure, focused activities, and the ability to pay attention to what happens.
 
+<p>The best test is one live evening that people pay for. This video, from my company Ruzuku, shows how.</p>
+
+<div style="max-width:720px;margin:0 auto 24px;"><iframe width="720" height="405" src="https://www.youtube-nocookie.com/embed/05gOzYSWZgc" title="How to Validate an Online Course Idea Before You Build It" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;"></iframe></div>
+
+<p>I’m a co-founder of Ruzuku, so this one is ours.</p>
+
 ### Observe, Don't Just Teach
 
 During your pilot, split your attention between teaching and observing:

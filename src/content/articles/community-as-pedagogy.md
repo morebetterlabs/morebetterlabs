@@ -160,6 +160,12 @@ Live sessions serve two distinct purposes. First, they create external structure
 
 Live interaction doesn't have to be elaborate. A 30-minute weekly check-in can anchor an entire week of asynchronous work. What matters is regularity and genuine interaction, not production value.
 
+<p>The first week tells you who may need a note from you. This video shows our data from Ruzuku.</p>
+
+<div style="max-width:720px;margin:0 auto 24px;"><iframe width="720" height="405" src="https://www.youtube-nocookie.com/embed/4KRq5LHm_vk" title="How to Increase Course Completion Rates: Start With the First Week" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;"></iframe></div>
+
+<p>I co-founded Ruzuku, and the numbers come from courses taught there. They show a pattern, not a cause.</p>
+
 ### Approach 4: Accountability and Coaching
 
 **Design principle**: Provide structured support that keeps learners on track toward their outcomes.
