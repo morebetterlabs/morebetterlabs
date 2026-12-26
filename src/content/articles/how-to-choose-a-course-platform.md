@@ -143,6 +143,12 @@ Before you open another feature table, try this. Write down one week of your cou
 
 Then underline the sentence where the learning actually happens. It might be a lesson, a conversation, a live session or practice on their own. That sentence tells you which category to look at first. Only then go back to the feature tables, and use them to choose within that category.
 
+<p>If you can’t tell how you teach best, start with what your student has to do. This video follows one lesson that needed a different style.</p>
+
+<div style="max-width:720px;margin:0 auto 24px;"><iframe width="720" height="405" src="https://www.youtube-nocookie.com/embed/OcqGshZYOfo" title="Teaching Styles for Online Courses: Four Types and When to Use Them" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;"></iframe></div>
+
+<p>My article on <a href="https://www.ruzuku.com/learn/articles/teaching-styles-for-online-courses">matching a teaching style to the skill</a> has more examples. The video and the article are both from Ruzuku, one of the platforms I named above. I’m its co-founder.</p>
+
 If you're still torn, choose for the course you'll teach next, not the business you might run in five years. You'll learn more from teaching it than from another round of comparing. That's the argument I make in [Why Your First Course Should Be Imperfect](/learning-design/why-your-first-course-should-be-imperfect/).
 
 ---

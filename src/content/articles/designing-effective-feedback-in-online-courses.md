@@ -65,6 +65,12 @@ The most impactful but least scalable. Instructor feedback works best on substan
 
 In teaching at UNC's School of Education, I've found that instructor feedback is most effective when it's concentrated at transition points — moments where students move from one phase of learning to the next. Feedback on a first draft before revision. Feedback on a project plan before execution. These are the leverage points.
 
+<p>Ask for one minute of homework and you’ll have time to answer it. This Ruzuku video shows how.</p>
+
+<div style="max-width:720px;margin:0 auto 24px;"><iframe width="720" height="405" src="https://www.youtube-nocookie.com/embed/g502P5wwKRE" title="How to Give Feedback in an Online Course Without Falling Behind" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;"></iframe></div>
+
+<p>I wrote more there about <a href="https://www.ruzuku.com/learn/articles/interactive-online-course-design">homework that’s easy to answer</a>. You’re seeing my own company’s video here. I co-founded Ruzuku.</p>
+
 ### Peer Feedback
 
 Research on peer assessment shows it benefits both the giver and the receiver (Topping, 1998). The student receiving feedback gets a different perspective on their work. The student giving feedback engages in evaluative thinking that deepens their own understanding.
